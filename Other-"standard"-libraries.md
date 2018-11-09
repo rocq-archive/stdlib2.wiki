@@ -40,3 +40,7 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Mostly data types, not a lot of generic interfaces.
   + Lots of hints and patterns to improve type class resolution and type checking.
   + Module naming convention: `stdpp.fin`, snake_case for identifiers
+- [hott-coq](https://github.com/HoTT/HoTT)
+  + Based on homotopy type theory
+  + Very math (e.g. topology) inspired.
+  + Possibly more difficult to approach from a programming background.
