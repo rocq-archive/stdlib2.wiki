@@ -24,6 +24,11 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Mostly for smoothing the extraction from Coq to Haskell.
   + Module naming convention `Hask.Data.List`, names reflect their Haskell names, e.g. `Maybe` instead of `option`.
 - [coq-prelude](https://github.com/ANSSI-FR/coq-prelude)
+  + "Inspired by Haskell"
+  + Mostly focused on Monads
+  + Module naming convention `Control.Classes`, `Control.State`, etc.
+  + `camelCase` for definitions and `CamelCase` for types/classes.
+  + License: GPL3
 - [mathclasses](https://github.com/coq-community/math-classes)
   + Type classes
   + Pervasive setoids
