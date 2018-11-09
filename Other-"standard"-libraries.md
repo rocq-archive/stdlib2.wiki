@@ -1,16 +1,10 @@
-"Standard" Libraries for other Languages
-==
-
-- Agda https://github.com/agda/agda-stdlib
-- F* https://github.com/FStarLang/FStar/tree/master/ulib
-- Idris https://github.com/idris-lang/Idris-dev/tree/master/libs
-- Lean https://github.com/leanprover/mathlib
-
 Other "Standard" Libraries for Coq
 ==
 
 There is a cottage industry of alternative standard libraries/extensions to the standard library.
 
+- [Coq](https://github.com/coq/coq)
+  + Grew organically over time, lots of different conventions.
 - [coq-ext-lib](https://github.com/coq-ext-lib/coq-ext-lib)
   + Type classes
   + Originally minimal use of dependent types (that has changed a little bit).
@@ -44,3 +38,11 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Based on homotopy type theory
   + Very math (e.g. topology) inspired.
   + Possibly more difficult to approach from a programming background.
+
+"Standard" Libraries for other Languages
+==
+
+- Agda https://github.com/agda/agda-stdlib
+- F* https://github.com/FStarLang/FStar/tree/master/ulib
+- Idris https://github.com/idris-lang/Idris-dev/tree/master/libs
+- Lean https://github.com/leanprover/mathlib
