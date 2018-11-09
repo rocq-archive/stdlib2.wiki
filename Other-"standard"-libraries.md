@@ -39,6 +39,7 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Very math (e.g. topology) inspired.
   + Possibly more difficult to approach from a programming background.
   + [Style file](https://github.com/HoTT/HoTT/blob/master/STYLE.md) describes various conventions, e.g., around typeclass usage, naming conventions, organization, etc
+    * Typeclasses used for trunctation levels are required to form a DAG; in general, when we have `A <-> B` for `A` and `B` both classes, we must pick a canonical flow direction so that typeclass resolution neither loops nor misses things.
   + Within the [Categories directory](https://github.com/HoTT/HoTT/tree/master/theories/Categories):
     * Every file contains approximately one "main" theorem or construction
     * Related constructions are grouped together in the same directory
