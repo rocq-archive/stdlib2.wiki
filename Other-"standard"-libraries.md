@@ -38,6 +38,13 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Based on homotopy type theory
   + Very math (e.g. topology) inspired.
   + Possibly more difficult to approach from a programming background.
+  + [Style file](https://github.com/HoTT/HoTT/blob/master/STYLE.md) describes various conventions, e.g., around typeclass usage, naming conventions, organization, etc
+  + Within the [Categories directory](https://github.com/HoTT/HoTT/tree/master/theories/Categories):
+    * Every file contains approximately one "main" theorem or construction
+    * Related constructions are grouped together in the same directory
+    * Every directory `Foo/Bar/` has a corresponding module `Foo/Bar.v` which `Require`s and `Include`s the relevant files in `Foo/Bar/` so that one can `Require Import Foo.Bar` and get access to the relevant things both at top level and with absolute name `Foo.Bar.*`.
+    * Automated proofs are considered to be "not yet polished enough" if they contain more manual structure than (optionally) `induction` followed by `repeat match goal with` / `repeat first`.
+
 
 "Standard" Libraries for other Languages
 ==
