@@ -24,8 +24,13 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + `camelCase` for definitions and `CamelCase` for types/classes.
   + License: GPL3
 - [mathclasses](https://github.com/coq-community/math-classes)
-  + Type classes
+  + First big library based on Type classes.
+  + Proposed the unbundled approach, which is now standard.
   + Pervasive setoids
+  + Algebraic hierarchy
+  + Category theory
+  + Universal algebra
+  + Exact real number computation
   + License: Public domain
 - [ssreflect](http://ssr.msr-inria.inria.fr/)
   + Canonical structures
@@ -45,6 +50,8 @@ There is a cottage industry of alternative standard libraries/extensions to the 
     * Related constructions are grouped together in the same directory
     * Every directory `Foo/Bar/` has a corresponding module `Foo/Bar.v` which `Require`s and `Include`s the relevant files in `Foo/Bar/` so that one can `Require Import Foo.Bar` and get access to the relevant things both at top level and with absolute name `Foo.Bar.*`.
     * Automated proofs are considered to be "not yet polished enough" if they contain more manual structure than (optionally) `induction` followed by `repeat match goal with` / `repeat first`.
+
+Last section of https://hal.inria.fr/hal-00816703v1/ provides a comparison between type classes and canonical structures.
 
 
 "Standard" Libraries for other Languages
