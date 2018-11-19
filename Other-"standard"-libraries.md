@@ -35,8 +35,20 @@ There is a cottage industry of alternative standard libraries/extensions to the 
 - [ssreflect](http://ssr.msr-inria.inria.fr/)
   + Canonical structures
 - [stdpp](https://gitlab.mpi-sws.org/iris/stdpp)
-  + Type classes
-  + Mostly data types, not a lot of generic interfaces.
+  + Uses type classes for building abstractions.
+    * Most general purpose notations in stdpp are overloaded using operational type classes.
+    * Type classes are used to describe properties of types: being inhabited, countable, finite, having decidable equality, etc.
+    * Type classes are used for abstractions around orders, finite sets, and finite maps.
+  + Contains a large library of operations/properties about lists.
+  + Contains a large library of operations/properties about sets.
+    * There are a number of abstractions for different implementations of (finite) sets.
+    * Some implementations that are available: 1.) a generic finite set construction based on radix-2 search trees for any countable type, 2.) sets as lists (up to permutation), both a version with and without duplicates 3.) general sets over a carrier `A` as either `A → Prop` or `A → bool`.
+    * There is a generic and extensible tactic `set_solver` that is able to solve goals involving sets. The tactic is generic because it works for any finite set implementation, and modular because it can easily be extended (via type classes) to support additional connectives on sets.
+  + Contains a large library of operations/properties about finite maps.
+    * Like sets, there are a number of abstractions to support different implementations.
+    * The most widely used implementation is based on radix-2 search trees, and supports keys of any countable type. This implementation enjoys `m1 = m2 ↔ ∀ i, m1 !! i = m2 !! i` where `=` is the Leibniz equality.
+  + Uses Leibniz equality by default, but also has support for setoids on top of that (often in terms of more general lemmas).
+  + Has a reasonably powerful general purpose solver called `naive_solver` that tries to prove goals by means of brute force (with some tricks to make it kind of breadth first to avoid it diverging too often).
   + Lots of hints and patterns to improve type class resolution and type checking.
   + Module naming convention: `stdpp.fin`, snake_case for identifiers
 - [hott-coq](https://github.com/HoTT/HoTT)
