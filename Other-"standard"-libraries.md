@@ -37,7 +37,8 @@ There is a cottage industry of alternative standard libraries/extensions to the 
 - [stdpp](https://gitlab.mpi-sws.org/iris/stdpp)
   + Uses type classes for building abstractions.
     * Most general purpose notations in stdpp are overloaded using operational type classes.
-    * Type classes are used to describe properties of types: being inhabited, countable, finite, having decidable equality, etc.
+    * There is support for overloaded notations for monads (like the "do" notation), but no general purpose theory about them. We found such general purpose theory not too useful in practice, because one mostly uses properties that are very specific to the monad being used (like list, set, option).
+    * Type classes are used to describe properties of types: being inhabited, countable, finite, having decidable equality, being infinite, having UIP, etc.
     * Type classes are used for abstractions around orders, finite sets, and finite maps.
     * There are no type classes for abstractions over number types. This is deliberate, because it having such tactics would break tactics like `lia` that are too useful in practice.
   + Contains a large library of operations/properties about lists.
