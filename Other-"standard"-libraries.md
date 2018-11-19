@@ -39,6 +39,7 @@ There is a cottage industry of alternative standard libraries/extensions to the 
     * Most general purpose notations in stdpp are overloaded using operational type classes.
     * Type classes are used to describe properties of types: being inhabited, countable, finite, having decidable equality, etc.
     * Type classes are used for abstractions around orders, finite sets, and finite maps.
+    * There are no type classes for abstractions over number types. This is deliberate, because it having such tactics would break tactics like `lia` that are too useful in practice.
   + Contains a large library of operations/properties about lists.
   + Contains a large library of operations/properties about sets.
     * There are a number of abstractions for different implementations of (finite) sets.
