@@ -71,6 +71,7 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Relies on classical axioms
 - [StructTact](https://github.com/uwplse/StructTact)
   + Tactic and utility lemma library
+- [Hahn library][https://github.com/vafeiadis/hahn]
 
 Last section of https://hal.inria.fr/hal-00816703v1/ provides a comparison between type classes and canonical structures.
 
