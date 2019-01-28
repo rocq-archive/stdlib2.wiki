@@ -1,22 +1,21 @@
-% Turning `eqType` into a `Class`
-% Vincent & co.
-% Autumn 2018
+# An experiment: Turning `eqType` into a `Class`
 
-# An experiment
+(Slides from a [Working Group](https://github.com/coq/coq/wiki/CoqWG-2018-12-19))
 
-Context
- :  explore canonical structures and type classes for `stdlib2`
+## Context
 
-    How to overload notations, operator names, lemmas?
+ -  Explore canonical structures and type classes for `stdlib2`
 
-Basic idea
- :  rebuild the mathematical components library using type classes
- :  current state <https://github.com/vbgl/math-comp/tree/typeclasses>
+ -  How to overload notations, operator names, lemmas?
 
-. . .
+## Basic idea
 
-Spoiler
- :  not yet successful; but we’ve learned a few things
+ -  Rebuild the mathematical components library using type classes
+ -  current state <https://github.com/vbgl/math-comp/tree/typeclasses>
+
+## Spoiler
+
+ -  Not yet successful; but we’ve learned a few things
  
 # Limitations of Canonical Structures
 
