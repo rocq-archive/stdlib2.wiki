@@ -153,5 +153,5 @@ It is very difficult to correctly guide the resolution, since the other end of t
 
   - Will the open issues be addressed?
   - Should we carry on this experiment?
-  - Are unification hints the real solution? or ELPI?
+  - Are unification hints the real solution? or ELPI? or theory [combinators]( https://arxiv.org/abs/1812.08079)
 
