@@ -28,7 +28,7 @@
 
 ![Source: “A Small Scale Reflection Extension for the Coq system”, Gonthier, Mahboubi, Tassi, 2009](hierarchy.png)
 
-# Witch canonical structures: Superstructures as subobjects
+# Which canonical structures: Superstructures as subobjects
 
 ~~~
 Module Choice.
