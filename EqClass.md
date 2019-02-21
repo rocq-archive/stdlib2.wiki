@@ -30,7 +30,7 @@
 
 # Which canonical structures: Superstructures as subobjects
 
-~~~
+~~~Coq
 Module Choice.
 
 Record mixin_of T := Mixin {
@@ -54,7 +54,7 @@ End Choice.
 
 # Inference by unification
 
-~~~
+~~~Coq
 Goal forall (T: Choice.type) (x : Choice.sort T), x == x.
 ~~~
 
@@ -68,7 +68,7 @@ fortunately, `Choice.eqType` has been registered as canonical.
 
 # With type classes
 
-~~~
+~~~Coq
 Module Choice.
 
 Record mixin_of T := Mixin {
@@ -88,7 +88,7 @@ End Choice.
 
 # Inference by resolution (à la Prolog)
 
-~~~
+~~~Coq
 Goal forall (T: Type) (cT: Choice.class T) (x: T), x == x.
 ~~~
 
