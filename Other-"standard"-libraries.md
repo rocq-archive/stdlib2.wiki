@@ -17,6 +17,7 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Type classes
   + Mostly for smoothing the extraction from Coq to Haskell.
   + Module naming convention `Hask.Data.List`, names reflect their Haskell names, e.g. `Maybe` instead of `option`.
+  + This project seems to share some goals with the [hs-to-coq](https://github.com/antalsz/hs-to-coq/tree/master/base) base library.
 - [coq-prelude](https://github.com/ANSSI-FR/coq-prelude)
   + "Inspired by Haskell"
   + Mostly focused on Monads
