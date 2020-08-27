@@ -33,7 +33,7 @@ There is a cottage industry of alternative standard libraries/extensions to the 
   + Universal algebra
   + Exact real number computation
   + License: Public domain
-- [ssreflect](http://ssr.msr-inria.inria.fr/)
+- [Mathematical Components](https://math-comp.github.io)
   + Canonical structures
 - [stdpp](https://gitlab.mpi-sws.org/iris/stdpp)
   + Uses type classes for building abstractions.
