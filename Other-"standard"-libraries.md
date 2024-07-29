@@ -34,7 +34,10 @@ There is a cottage industry of alternative standard libraries/extensions to the 
     + Exact real number computation
     + License: Public domain
   - [Mathematical Components](https://math-comp.github.io)
-    + Canonical structures
+    + Along with [Analysis](https://github.com/math-comp/analysis), the most complete basis for mathematical developments in Coq
+    + bigop, matrices, finite functions,...
+    + Extensive hierarchies of algebraic structures
+    + Uses [Hierarchy-Builder](https://github.com/math-comp/hierarchy-builder) that currently uses canonical structures
   - [Stdlib](https://github.com/coq/coq/tree/master/theories)
     + The historical standard library of Coq
     + Grew organically over time, lots of different conventions.
