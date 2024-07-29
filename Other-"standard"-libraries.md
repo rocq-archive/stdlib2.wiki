@@ -67,7 +67,7 @@ There is a cottage industry of alternative standard libraries/extensions to the 
     * Automated proofs are considered to be "not yet polished enough" if they contain more manual structure than (optionally) `induction` followed by `repeat match goal with` / `repeat first`.
 - [fiat-crypto "Util" directory](https://github.com/mit-plv/fiat-crypto/tree/master/src/Util) is standard-ish, in particular it has systematic lemmas and tactics for `list` and `Z`. There is also [fiat-crypto Algebra](https://github.com/mit-plv/fiat-crypto/tree/master/src/Algebra) which is is designed for reasoning about code that itself does not depent the algebra library.
 - mit-plv [coqutil](https://github.com/mit-plv/coqutil/tree/master/src) is a minimalistic selection of common bits from various developments at MIT
-- [TLC](https://gitlab.inria.fr/charguer/tlc) 
+- [TLC](https://github.com/charguer/tlc)
   + Explicitly aims to be an alternative standard library
   + Relies on classical axioms
 - [StructTact](https://github.com/uwplse/StructTact)
